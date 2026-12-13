@@ -222,7 +222,7 @@ async def to_code(config):
     cg.add_library(
         name="ESPMeshMesh",
         version=None,
-        repository="https://github.com/DDanii/espmeshmesh.git#main",
+        repository="https://github.com/DDanii/espmeshmesh.git#main"
     )
 
     if CORE.is_esp8266 and not CORE.using_toolchain_platformio:
