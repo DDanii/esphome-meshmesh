@@ -219,11 +219,11 @@ async def to_code(config):
     #     version="1.6.9",
     #     repository="file://" + _espmeshmesh_path,
     # )
-cg.add_library(
-    name="ESPMeshMesh",
-    version=None,
-    repository="https://github.com/DDanii/ESPMeshMesh.git#main",
-)
+    cg.add_library(
+        name="ESPMeshMesh",
+        version=None,
+        repository="https://github.com/DDanii/espmeshmesh.git#main",
+    )
 
     if CORE.is_esp8266 and not CORE.using_toolchain_platformio:
         # ESPHome 2026.10+ native ESP8266 'arduino' toolchain rejects the registry
